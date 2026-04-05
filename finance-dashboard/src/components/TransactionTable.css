@@ -1,0 +1,18 @@
+/* Empty state */
+.empty-msg {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* Type colors */
+.income {
+  color: #22c55e;
+  font-weight: 500;
+}
+
+.expense {
+  color: #ef4444;
+  font-weight: 500;
+}

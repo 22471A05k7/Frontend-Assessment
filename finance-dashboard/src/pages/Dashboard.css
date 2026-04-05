@@ -1,0 +1,166 @@
+/* ===== ROOT COLORS ===== */
+:root {
+  --primary: #3b82f6;
+  --bg: #f4f6f8;
+  --card-bg: #ffffff;
+  --text-dark: #1e293b;
+  --text-light: #64748b;
+  --border: #e5e7eb;
+}
+
+/* ===== MAIN ===== */
+.dashboard {
+  padding: 20px;
+  min-height: 100vh;
+  background: var(--bg);
+  font-family: Arial, sans-serif;
+}
+
+/* ===== HEADER ===== */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+h1 {
+  font-size: 26px;
+  color: var(--primary);
+  margin: 0;
+}
+
+/* ===== CARDS ===== */
+.cards {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.card {
+  flex: 1;
+  background: var(--card-bg);
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+/* Left color border for cards */
+.card:nth-child(1) {
+  border-left: 4px solid var(--primary);
+}
+
+.card:nth-child(2) {
+  border-left: 4px solid #22c55e;
+}
+
+.card:nth-child(3) {
+  border-left: 4px solid #ef4444;
+}
+
+/* Card text */
+.card h3 {
+  margin: 0;
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.card p {
+  margin-top: 8px;
+  font-size: 22px;
+  font-weight: bold;
+  color: var(--text-dark);
+}
+
+/* ===== BUTTON ===== */
+.add-btn {
+  margin: 10px 0 15px;
+  padding: 10px 16px;
+  background: var(--primary);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #2563eb;
+}
+
+/* ===== FILTERS ===== */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.filters input,
+.filters select {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.filters input:focus,
+.filters select:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+/* ===== CHART ===== */
+.chart-box {
+  margin-top: 20px;
+  background: var(--card-bg);
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.chart-box h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: var(--text-dark);
+}
+
+/* ===== INSIGHTS ===== */
+.insights {
+  margin-top: 20px;
+  background: var(--card-bg);
+  padding: 15px;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+}
+
+.insights h2 {
+  margin-bottom: 10px;
+  font-size: 18px;
+  color: var(--text-dark);
+}
+
+.insights p {
+  margin: 6px 0;
+  color: var(--text-light);
+  font-size: 14px;
+}
+
+/* ===== GLOBAL SPACING ===== */
+.dashboard > * {
+  margin-bottom: 15px;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .cards {
+    flex-direction: column;
+  }
+
+  .filters {
+    flex-direction: column;
+  }
+
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+}
